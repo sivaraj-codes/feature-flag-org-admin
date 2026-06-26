@@ -18,8 +18,8 @@ const loginSchema = yup.object({
 });
 
 const initFormValues = {
-  email: "",
-  password: "",
+  email: "admin@gmail.com",
+  password: "admin@2026",
 };
 
 const SignInForm = ({ onSwitchToSignup }) => {
@@ -45,7 +45,9 @@ const SignInForm = ({ onSwitchToSignup }) => {
     <section className={styles.card}>
       {/* Brand */}
       <header className={styles.brand}>
-        <span className={styles.brandIcon} aria-hidden="true">⚑</span>
+        <span className={styles.brandIcon} aria-hidden="true">
+          ⚑
+        </span>
         <div>
           <p className={styles.brandName}>FlagForge</p>
           <p className={styles.brandRole}>Org Admin Portal</p>
@@ -53,14 +55,23 @@ const SignInForm = ({ onSwitchToSignup }) => {
       </header>
 
       <h1 className={styles.heading}>Sign In</h1>
-      <p className={styles.subheading}>Access your organization's flag management</p>
+      <p className={styles.subheading}>
+        Access your organization's flag management
+      </p>
 
       <Formik
         initialValues={initFormValues}
         validationSchema={loginSchema}
         onSubmit={handleLogin}
       >
-        {({ values, errors, touched, isSubmitting, handleChange, handleBlur }) => (
+        {({
+          values,
+          errors,
+          touched,
+          isSubmitting,
+          handleChange,
+          handleBlur,
+        }) => (
           <Form aria-label="Login form">
             <div className={styles.formGroup}>
               <label htmlFor="email">Email Address</label>
@@ -93,7 +104,11 @@ const SignInForm = ({ onSwitchToSignup }) => {
                 data-error={Boolean(touched?.password && errors?.password)}
                 aria-label="Password"
               />
-              <ErrorMessage name="password" component="div" className="errorMsg" />
+              <ErrorMessage
+                name="password"
+                component="div"
+                className="errorMsg"
+              />
             </div>
 
             <button
@@ -110,7 +125,11 @@ const SignInForm = ({ onSwitchToSignup }) => {
 
       <p className={styles.switchText}>
         Don't have an account?{" "}
-        <button type="button" className={styles.switchLink} onClick={onSwitchToSignup}>
+        <button
+          type="button"
+          className={styles.switchLink}
+          onClick={onSwitchToSignup}
+        >
           Sign up
         </button>
       </p>

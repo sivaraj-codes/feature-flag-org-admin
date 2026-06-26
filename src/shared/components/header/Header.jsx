@@ -17,16 +17,16 @@ const Header = () => {
           <span className={styles.badge}>Org Admin</span>
         </div>
 
-        <nav className={styles.nav}>
+        {/* <nav className={styles.nav}>
           <NavLink to="/feature-flags" className={getNavClass}>
             Feature Flags
           </NavLink>
-        </nav>
+        </nav> */}
 
         <div className={styles.userArea}>
-          {user?.email && (
+          {/* {user?.email && (
             <span className={styles.userEmail}>{user.email}</span>
-          )}
+          )} */}
           <button className={styles.logoutBtn} onClick={logout}>
             Logout
           </button>
