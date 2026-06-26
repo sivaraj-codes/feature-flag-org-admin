@@ -1,0 +1,14 @@
+.card {
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+
+.tableActions {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--sp-3);
+    padding: var(--sp-2);
+}
