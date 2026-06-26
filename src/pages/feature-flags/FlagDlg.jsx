@@ -34,7 +34,6 @@ export const FlagDlg = forwardRef(
     const handleSubmit = async (values, { setSubmitting, resetForm }) => {
       try {
         console.log("Form values:", values);
-        // return;
         if (isEditMode) {
           await updateOrgFlag({ id: savedValues._id, payload: values });
           toast.success("Feature flag updated!");

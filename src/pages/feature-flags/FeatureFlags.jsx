@@ -44,7 +44,6 @@ export const FeatureFlags = () => {
   );
 
   const handleDelete = (id) => {
-    // if (!window.confirm("Delete this flag?")) return;
     deleteFlag(id);
   };
 
